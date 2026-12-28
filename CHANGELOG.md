@@ -2,13 +2,14 @@
 
 ## Unreleased
 
-### Fixed
-
-- A quest you focus from a map icon stays tracked while it is focused, also when it is in another zone. Before, it was untracked again right away and lost the focus.
-
 ### Changed
 
 - A quest you untrack stays untracked when you come back to its zone or log in again. Before, it came back as soon as you changed zone.
+
+### Fixed
+
+- A quest you focus from a map icon stays tracked while it is focused, also when it is in another zone. Before, it was untracked again right away and lost the focus.
+- In a dungeon that has no map, the zone section no longer lists quests from the whole continent.
 
 ## 0.5.0
 
