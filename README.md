@@ -2,6 +2,8 @@
 
 A WoW Forever addon (interface 16001) that keeps Blizzard's quest tracker focused on where you are.
 
+This is a fork of [postazure/wow-addon-quest-pin](https://github.com/postazure/wow-addon-quest-pin) with extra fixes, listed under **Unreleased** in the [changelog](CHANGELOG.md).
+
 ![icon](icon.png)
 
 ![The tracker and quest log](screenshots/1-tracker-and-log.png)
