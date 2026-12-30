@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.5.2
+
 ### Fixed
 
 - The item button next to a tracked quest can be clicked again. Before, the clickable quest text covered it.
