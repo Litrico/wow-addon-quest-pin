@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Fixed
+
+- No more "Auras cannot be accessed" error from the quest tracker when you level up in combat or fight in a dungeon.
+
 ## 0.5.2
 
 ### Fixed

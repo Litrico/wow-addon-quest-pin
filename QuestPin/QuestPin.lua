@@ -496,6 +496,10 @@ local function Install(tries)
     end
     installed = true
 
+    -- With our sections in it, the tracker's updates run tainted. Its scenario section then errors in
+    -- combat, where tainted code can't read auras. It only looks for Torghast buffs, so skip the auras.
+    ShouldShowMawBuffs = IsInJailersTower
+
     -- Pinned, then the zone section, then Ready to turn in.
     local order = blizzard.uiOrder or 4
     QuestPinPinnedTracker.uiOrder = order - 0.5
